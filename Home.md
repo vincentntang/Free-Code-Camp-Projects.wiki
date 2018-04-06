@@ -1,0 +1,1 @@
+Does anyone actually use a wiki? Seems kind of pointless. I think using README.md files in their respective /folders/ pages is better
